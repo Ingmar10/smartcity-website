@@ -13,6 +13,7 @@ const SOURCES = new Set([
   "university-waitlist",
   "network-apply",
   "inventory-waitlist",
+  "free-game",
 ]);
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;

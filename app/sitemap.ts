@@ -11,6 +11,7 @@ const ROUTES: { path: string; priority: number; changeFrequency: "weekly" | "mon
   { path: "/voice", priority: 0.6, changeFrequency: "monthly" },
   { path: "/payments", priority: 0.6, changeFrequency: "monthly" },
   { path: "/university", priority: 0.5, changeFrequency: "monthly" },
+  { path: "/free-game", priority: 0.7, changeFrequency: "monthly" },
   { path: "/about", priority: 0.6, changeFrequency: "monthly" },
   { path: "/contact", priority: 0.7, changeFrequency: "monthly" },
   { path: "/dialbolt/consent", priority: 0.3, changeFrequency: "monthly" },
